@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36610623/README.md)
-# fluidbar# FluidBar – public beta
+# FluidBar – public beta
 
 A dock for Windows 11 (64-bit) that replaces the taskbar: apps grouped with window previews, widgets (clock,
 calendar, weather, volume mixer, notes, timer, battery and more), its own Start menu, search and tray.
