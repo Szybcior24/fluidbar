@@ -79,12 +79,13 @@ FluidBar comes with matching wallpapers.
   </tr>
 </table>
 
-Also on board: copying text from any picture or video on the screen, an internet speed test, the system tray, CPU, RAM and GPU readings, an
+Also on board: copying text from any picture or video on the screen, an internet speed test, RGB lighting for
+Keychron keyboards and everything [OpenRGB](https://openrgb.org) reaches, the system tray, CPU, RAM and GPU readings, an
 Alt+Tab you can narrow down by typing, virtual desktops, app updates through winget, and a dock on every monitor.
 
 ## Make it yours
 
-Choose a look, a size and the widgets, then drag them into the order you like. There are 51 widgets, and an empty
+Choose a look, a size and the widgets, then drag them into the order you like. There are 52 widgets, and an empty
 dock is fine too. Icons can grow under the pointer if you turn that on.
 
 Keep three docks and switch between them: Main, Work and Game each remember their own look, widgets and pinned apps.
@@ -123,7 +124,7 @@ FluidBar sends nothing to its author. It goes online only for what you switch on
 (Yahoo Finance), exchange rates (frankfurter.dev), the ping in the network window (1.1.1.1), the speed test
 you start there (Cloudflare), and app updates (winget).
 Once a day it also asks GitHub for a newer FluidBar; you can turn that off, and nothing installs without your click.
-Notes, tasks and screen time stay in a folder on your PC. Text copied from the screen is
+The lighting widget talks to OpenRGB only on your own PC. Notes, tasks and screen time stay in a folder on your PC. Text copied from the screen is
 read by Windows on your PC.
 
 ## Feedback
