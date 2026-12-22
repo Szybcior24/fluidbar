@@ -55,6 +55,14 @@ FluidBar comes with matching wallpapers.
     <td><img src="images/timer.png" alt="Timer"><br><b>Timer and stopwatch</b><br>Presets or your own time, with the countdown on the dock.</td>
     <td><img src="images/music.png" alt="Music"><br><b>Now playing</b><br>Cover, title and controls for whatever is playing.</td>
   </tr>
+  <tr>
+    <td><img src="images/downloads.png" alt="Newest downloads"><br><b>Downloads</b><br>Your newest files one click away. Open one, or drag it into another app.</td>
+    <td><img src="images/colors.png" alt="Color picker"><br><b>Color picker</b><br>Pick any color on the screen with a magnifier. The code is copied, and the last eight stay in the list.</td>
+  </tr>
+  <tr>
+    <td><img src="images/breaks.png" alt="Break reminder"><br><b>Breaks</b><br>Counts your time at the PC and tells you when to rest: every 20, 30, 45 or 60 minutes.</td>
+    <td><img src="images/batteries.png" alt="Batteries of a mouse and a headset"><br><b>Batteries</b><br>Wireless mice, keyboards, headsets and controllers in one place, without their makers' apps.</td>
+  </tr>
 </table>
 
 ## Just type it
@@ -66,20 +74,21 @@ FluidBar comes with matching wallpapers.
       <code>volume 30</code> · <code>mute</code> · <code>pause</code><br>
       <code>timer 10</code> · <code>pomodoro</code><br>
       <code>todo buy milk</code><br>
-      <code>theme black</code> · <code>dock work</code> · <code>lock</code><br><br>
+      <code>theme black</code> · <code>dock work</code> · <code>color</code> · <code>text</code> · <code>lock</code><br><br>
       Sums, units and currencies get an answer right there.</td>
   </tr>
 </table>
 
-Also on board: the system tray, CPU, RAM, GPU and network readings, batteries of wireless mice and headsets, an
+Also on board: copying text from any picture or video on the screen, the system tray, CPU, RAM, GPU and network readings, an
 Alt+Tab you can narrow down by typing, virtual desktops, app updates through winget, and a dock on every monitor.
 
 ## Make it yours
 
-Choose a look, a size and the widgets, then drag them into the order you like. There are over 40 widgets, and an empty
-dock is fine too.
+Choose a look, a size and the widgets, then drag them into the order you like. There are 51 widgets, and an empty
+dock is fine too. Icons can grow under the pointer if you turn that on.
 
 Keep three docks and switch between them: Main, Work and Game each remember their own look, widgets and pinned apps.
+Game can switch on by itself when a full-screen game starts and leave when it closes.
 
 ![Appearance settings](images/settings-appearance.png)
 
@@ -113,7 +122,8 @@ Get-FileHash .\FluidBar.exe
 FluidBar sends nothing to its author. It goes online only for what you switch on: weather (Open-Meteo), stock prices
 (Yahoo Finance), exchange rates (frankfurter.dev), the ping in the network window (1.1.1.1), and app updates (winget).
 Once a day it also asks GitHub for a newer FluidBar; you can turn that off, and nothing installs without your click.
-Notes, tasks and screen time stay in a folder on your PC.
+Notes, tasks and screen time stay in a folder on your PC. Text copied from the screen is
+read by Windows on your PC.
 
 ## Feedback
 
@@ -128,7 +138,7 @@ The source code is not public.
 ## Po polsku
 
 **FluidBar** to dock dla Windows 11 (64-bit), który zastępuje pasek zadań. Ma podglądy okien, własne menu Start,
-głośność każdej aplikacji osobno, kalendarz, pogodę, notatki, zadania, giełdę, kalkulator z walutami, polecenia w wyszukiwaniu („głośność 30”, „minutnik 10”), czas przy ekranie, Pomodoro, powiadomienia i pięć wyglądów. Działa po
+głośność każdej aplikacji osobno, kalendarz, pogodę, notatki, zadania, giełdę, kalkulator z walutami, pobrane pliki, próbnik kolorów, kopiowanie tekstu z obrazów, przypomnienia o przerwach, baterie myszy i słuchawek, polecenia w wyszukiwaniu („głośność 30”, „minutnik 10”), czas przy ekranie, Pomodoro, powiadomienia i pięć wyglądów. Działa po
 polsku i po angielsku, bez konta, reklam i telemetrii.
 
 1. Pobierz ZIP z [Releases](../../releases/latest) i rozpakuj cały folder, na przykład do `Dokumenty\FluidBar`.
