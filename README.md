@@ -91,7 +91,7 @@ Keep three docks and switch between them: Main, Work and Game each remember thei
    `Documents\FluidBar`.
 2. Run `FluidBar.exe`. It needs no administrator rights. A short welcome lets you pick the look and starting with
    Windows.
-3. To update, open Settings › System and press **Check for updates**.
+3. FluidBar tells you when a new version is out. Click the notice, then **Update** (Settings › System).
 
 <p align="center"><img src="images/welcome.png" width="560" alt="The welcome window of the first start"></p>
 
@@ -111,7 +111,8 @@ Get-FileHash .\FluidBar.exe
 ## Privacy
 
 FluidBar sends nothing to its author. It goes online only for what you switch on: weather (Open-Meteo), stock prices
-(Yahoo Finance), exchange rates (frankfurter.dev), the ping in the network window (1.1.1.1), app updates (winget) and its own updates (GitHub, when you ask).
+(Yahoo Finance), exchange rates (frankfurter.dev), the ping in the network window (1.1.1.1), and app updates (winget).
+Once a day it also asks GitHub for a newer FluidBar; you can turn that off, and nothing installs without your click.
 Notes, tasks and screen time stay in a folder on your PC.
 
 ## Feedback
@@ -132,7 +133,7 @@ polsku i po angielsku, bez konta, reklam i telemetrii.
 
 1. Pobierz ZIP z [Releases](../../releases/latest) i rozpakuj cały folder, na przykład do `Dokumenty\FluidBar`.
 2. Uruchom `FluidBar.exe`. Uprawnienia administratora nie są potrzebne.
-3. Aktualizacja: Ustawienia › System › **Sprawdź aktualizacje**.
+3. FluidBar powiadomi Cię o nowej wersji. Kliknij powiadomienie, a potem **Aktualizuj** (Ustawienia › System).
 
 Jeśli Windows pokaże „System Windows ochronił ten komputer”, to dlatego, że program nie ma jeszcze płatnego
 certyfikatu wydawcy. Przy pliku pobranym z tej strony kliknij **Więcej informacji**, a potem **Uruchom mimo to**.
