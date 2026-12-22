@@ -1,24 +1,124 @@
-# FluidBar – public beta
+<p align="center"><img src="images/hero.png" alt="FluidBar, a dock for Windows 11, on a northern lights wallpaper"></p>
 
-A dock for Windows 11 (64-bit) that replaces the taskbar: apps grouped with window previews, widgets (clock,
-calendar, weather, volume mixer, notes, timer, battery and more), its own Start menu, search and tray.
+<h3 align="center">A dock for Windows 11 that takes the place of the taskbar</h3>
 
-**Free beta.** Every feature works. In return, tell me what breaks and what you miss.
+<p align="center">
+  Your apps, window previews, widgets, a Start menu and the tray, in one bar that looks the way you want.<br>
+  <b>Free public beta</b> · Windows 11, 64-bit · English and Polish · no account, no ads, no telemetry
+</p>
 
-## Download
+<p align="center">
+  <a href="../../releases/latest"><b>Download the latest beta</b></a> ·
+  <a href="../../issues/new">Report a problem</a> ·
+  <a href="#po-polsku">Po polsku</a>
+</p>
 
-Get the latest ZIP from [Releases](../../releases/latest). Unpack the whole folder (for example into
-Documents\FluidBar) and run `FluidBar.exe`. It needs no administrator rights and installs nothing: the guide
-inside the ZIP (`README.txt`) explains what it changes in Windows and how to remove it.
+## Five looks
 
-Windows may warn "Windows protected your PC", because the program has no publisher signature yet. Click
-"More info", then "Run anyway".
+Dark glass, light glass, black, white and clear. It can turn light and dark together with Windows. Every popup, menu and widget follows the look you choose, and
+FluidBar comes with matching wallpapers.
+
+![The dock in its five looks](images/themes.png)
+
+## What it does
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/start.png" alt="Start menu with search"><br><b>Its own Start menu</b><br>Pinned apps, all apps and search through apps and files. The Windows key opens it.</td>
+    <td width="50%"><img src="images/previews.png" alt="Previews of three windows"><br><b>Window previews</b><br>One tile per app. Hover to see its windows, hold the pointer on one to peek at it full size.</td>
+  </tr>
+  <tr>
+    <td><img src="images/mixer.png" alt="Sound mixer"><br><b>Volume for every app</b><br>Turn one app down, mute another, switch between speakers and headphones.</td>
+    <td><img src="images/toggles.png" alt="Quick settings"><br><b>Quick settings</b><br>Wi-Fi, Bluetooth, night light, stay awake and the brightness of each monitor that supports it.</td>
+  </tr>
+  <tr>
+    <td><img src="images/calendar.png" alt="Calendar"><br><b>Calendar</b><br>A month at a glance, with your own events and reminders.</td>
+    <td><img src="images/weather.png" alt="Weather"><br><b>Weather</b><br>Now, the next hours and the next days, with sunrise and sunset.</td>
+  </tr>
+  <tr>
+    <td><img src="images/notes.png" alt="Notes"><br><b>Notes</b><br>Up to five notes, saved on your PC. Pin one to the desktop as a sticky note.</td>
+    <td><img src="images/notifications.png" alt="Notifications"><br><b>Notifications</b><br>Grouped by app, with history and do not disturb.</td>
+  </tr>
+  <tr>
+    <td><img src="images/stocks.png" alt="Stocks"><br><b>Stocks, currencies and crypto</b><br>Follow up to eight prices. The one you pick stays on the dock with today's change.</td>
+    <td><img src="images/calculator.png" alt="Calculator"><br><b>Calculator</b><br>Type a sum, a unit or an amount of money: <code>200+10%</code>, <code>5 km in mi</code>, <code>100 usd in eur</code>. It works in search too.</td>
+  </tr>
+  <tr>
+    <td><img src="images/tasks.png" alt="To-do list"><br><b>To-do</b><br>A short list one click away, with the number still open on the dock.</td>
+    <td><img src="images/screentime.png" alt="Screen time"><br><b>Screen time</b><br>Your day by the hour and by app. Counted and kept only on your PC.</td>
+  </tr>
+  <tr>
+    <td><img src="images/pomodoro.png" alt="Pomodoro timer"><br><b>Pomodoro</b><br>Focus rounds with breaks, 25/5 or 50/10, with the time left on the dock.</td>
+    <td><img src="images/progress.png" alt="Time progress"><br><b>Time progress</b><br>How much of the day, week, month or year is behind you.</td>
+  </tr>
+  <tr>
+    <td><img src="images/timer.png" alt="Timer"><br><b>Timer and stopwatch</b><br>Presets or your own time, with the countdown on the dock.</td>
+    <td><img src="images/music.png" alt="Music"><br><b>Now playing</b><br>Cover, title and controls for whatever is playing.</td>
+  </tr>
+</table>
+
+## Just type it
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/commands.png" alt="Theme commands in the search"></td>
+    <td width="50%">Press the Windows key and type what you want done:<br><br>
+      <code>volume 30</code> · <code>mute</code> · <code>pause</code><br>
+      <code>timer 10</code> · <code>pomodoro</code><br>
+      <code>todo buy milk</code><br>
+      <code>theme black</code> · <code>dock work</code> · <code>lock</code><br><br>
+      Sums, units and currencies get an answer right there.</td>
+  </tr>
+</table>
+
+Also on board: the system tray, CPU, RAM, GPU and network readings, batteries of wireless mice and headsets, an
+Alt+Tab you can narrow down by typing, virtual desktops, app updates through winget, and a dock on every monitor.
+
+## Make it yours
+
+Choose a look, a size and the widgets, then drag them into the order you like. There are over 40 widgets, and an empty
+dock is fine too.
+
+Keep three docks and switch between them: Main, Work and Game each remember their own look, widgets and pinned apps.
+
+![Appearance settings](images/settings-appearance.png)
+
+![The widget gallery](images/settings-widgets.png)
+
+## Install
+
+1. Download the ZIP from [Releases](../../releases/latest) and unpack the whole folder, for example into
+   `Documents\FluidBar`.
+2. Run `FluidBar.exe`. It needs no administrator rights. A short welcome lets you pick the look and starting with
+   Windows.
+3. To update, open Settings › System and press **Check for updates**.
+
+<p align="center"><img src="images/welcome.png" width="560" alt="The welcome window of the first start"></p>
+
+Closing FluidBar brings the Windows taskbar back. `README.txt` in the ZIP lists what it changes in Windows and how
+to remove it.
+
+### "Windows protected your PC"
+
+Windows shows this for new programs that have no paid publisher certificate yet, and FluidBar does not have one. If
+you downloaded it from this page, click **More info**, then **Run anyway**. To check your copy first, compare it
+with the SHA-256 GitHub shows next to each file in the release:
+
+```powershell
+Get-FileHash .\FluidBar.exe
+```
+
+## Privacy
+
+FluidBar sends nothing to its author. It goes online only for what you switch on: weather (Open-Meteo), stock prices
+(Yahoo Finance), exchange rates (frankfurter.dev), the ping in the network window (1.1.1.1), app updates (winget) and its own updates (GitHub, when you ask).
+Notes, tasks and screen time stay in a folder on your PC.
 
 ## Feedback
 
-Open an [issue](../../issues/new). Say what you did, what happened and what should have happened; a screenshot
-helps a lot. When something stops working, attach `%USERPROFILE%\.fluidbar\health.log`: a short log with no
-window names, file names or note content.
+This is a beta: tell me what breaks and what you miss. Open an [issue](../../issues/new) and say what you did, what
+happened and what should have happened. A screenshot helps a lot. When something stops working, attach
+`%USERPROFILE%\.fluidbar\health.log`, a short log with no window names, file names or note content.
 
 The source code is not public.
 
@@ -26,6 +126,16 @@ The source code is not public.
 
 ## Po polsku
 
-Dock dla Windows 11 (64-bit), który zastępuje pasek zadań. Bezpłatna beta: wszystko działa, a w zamian proszę
-o uwagi. ZIP pobierzesz z [Releases](../../releases/latest), instrukcja po polsku jest w środku
-(`Przeczytaj.txt`). Uwagi zgłaszaj w [Issues](../../issues/new), po polsku też.
+**FluidBar** to dock dla Windows 11 (64-bit), który zastępuje pasek zadań. Ma podglądy okien, własne menu Start,
+głośność każdej aplikacji osobno, kalendarz, pogodę, notatki, zadania, giełdę, kalkulator z walutami, polecenia w wyszukiwaniu („głośność 30”, „minutnik 10”), czas przy ekranie, Pomodoro, powiadomienia i pięć wyglądów. Działa po
+polsku i po angielsku, bez konta, reklam i telemetrii.
+
+1. Pobierz ZIP z [Releases](../../releases/latest) i rozpakuj cały folder, na przykład do `Dokumenty\FluidBar`.
+2. Uruchom `FluidBar.exe`. Uprawnienia administratora nie są potrzebne.
+3. Aktualizacja: Ustawienia › System › **Sprawdź aktualizacje**.
+
+Jeśli Windows pokaże „System Windows ochronił ten komputer”, to dlatego, że program nie ma jeszcze płatnego
+certyfikatu wydawcy. Przy pliku pobranym z tej strony kliknij **Więcej informacji**, a potem **Uruchom mimo to**.
+
+Beta jest bezpłatna. Uwagi zgłaszaj w [Issues](../../issues/new), po polsku też. Instrukcja jest w ZIP-ie
+(`Przeczytaj.txt`).
