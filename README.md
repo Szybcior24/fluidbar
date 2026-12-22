@@ -79,7 +79,7 @@ FluidBar comes with matching wallpapers.
   </tr>
 </table>
 
-Also on board: copying text from any picture or video on the screen, the system tray, CPU, RAM, GPU and network readings, an
+Also on board: copying text from any picture or video on the screen, an internet speed test, the system tray, CPU, RAM and GPU readings, an
 Alt+Tab you can narrow down by typing, virtual desktops, app updates through winget, and a dock on every monitor.
 
 ## Make it yours
@@ -120,7 +120,8 @@ Get-FileHash .\FluidBar.exe
 ## Privacy
 
 FluidBar sends nothing to its author. It goes online only for what you switch on: weather (Open-Meteo), stock prices
-(Yahoo Finance), exchange rates (frankfurter.dev), the ping in the network window (1.1.1.1), and app updates (winget).
+(Yahoo Finance), exchange rates (frankfurter.dev), the ping in the network window (1.1.1.1), the speed test
+you start there (Cloudflare), and app updates (winget).
 Once a day it also asks GitHub for a newer FluidBar; you can turn that off, and nothing installs without your click.
 Notes, tasks and screen time stay in a folder on your PC. Text copied from the screen is
 read by Windows on your PC.
