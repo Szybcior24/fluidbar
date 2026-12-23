@@ -25,10 +25,10 @@ FluidBar comes with matching wallpapers.
 <table>
   <tr>
     <td width="50%"><img src="images/start.png" alt="Start menu with search"><br><b>Its own Start menu</b><br>Pinned apps, all apps and search through apps and files. The Windows key opens it.</td>
-    <td width="50%"><img src="images/previews.png" alt="Previews of three windows"><br><b>Window previews</b><br>One tile per app. Hover to see its windows, hold the pointer on one to peek at it full size.</td>
+    <td width="50%"><img src="images/previews.png" alt="Previews of three windows"><br><b>Window previews</b><br>One tile per app. Hover to see its windows, hold the pointer on one to peek at it full size. Right-click for its recent files.</td>
   </tr>
   <tr>
-    <td><img src="images/mixer.png" alt="Sound mixer"><br><b>Volume for every app</b><br>Turn one app down, mute another, switch between speakers and headphones.</td>
+    <td><img src="images/mixer.png" alt="Sound mixer"><br><b>Volume for every app</b><br>Turn the wheel over an app's icon and only that app gets louder or quieter. Or open the mixer: mute one, switch between speakers and headphones.</td>
     <td><img src="images/toggles.png" alt="Quick settings"><br><b>Quick settings</b><br>Wi-Fi, Bluetooth, night light, stay awake and the brightness of each monitor that supports it.</td>
   </tr>
   <tr>
@@ -53,7 +53,7 @@ FluidBar comes with matching wallpapers.
   </tr>
   <tr>
     <td><img src="images/timer.png" alt="Timer"><br><b>Timer and stopwatch</b><br>Presets or your own time, with the countdown on the dock.</td>
-    <td><img src="images/music.png" alt="Music"><br><b>Now playing</b><br>Cover, title and controls for whatever is playing.</td>
+    <td><img src="images/music.png" alt="Music"><br><b>Now playing</b><br>Cover, title and controls for whatever is playing, and a visualizer that moves with the sound.</td>
   </tr>
   <tr>
     <td><img src="images/downloads.png" alt="Newest downloads"><br><b>Downloads</b><br>Your newest files one click away. Open one, or drag it into another app.</td>
@@ -81,11 +81,12 @@ FluidBar comes with matching wallpapers.
 
 Also on board: copying text from any picture or video on the screen, an internet speed test, RGB lighting for
 Keychron keyboards and everything [OpenRGB](https://openrgb.org) reaches, the system tray, CPU, RAM and GPU readings, an
-Alt+Tab you can narrow down by typing, virtual desktops, app updates through winget, and a dock on every monitor.
+Alt+Tab you can narrow down by typing, virtual desktops, app updates through winget, and a dock on every monitor,
+which can show only its own screen's windows.
 
 ## Make it yours
 
-Choose a look, a size and the widgets, then drag them into the order you like. There are 52 widgets, and an empty
+Choose a look, a size and the widgets, then drag them into the order you like. There are 53 widgets, and an empty
 dock is fine too. Icons can grow under the pointer if you turn that on.
 
 Keep three docks and switch between them: Main, Work and Game each remember their own look, widgets and pinned apps.
@@ -99,8 +100,8 @@ Game can switch on by itself when a full-screen game starts and leave when it cl
 
 1. Download the ZIP from [Releases](../../releases/latest) and unpack the whole folder, for example into
    `Documents\FluidBar`.
-2. Run `FluidBar.exe`. It needs no administrator rights. A short welcome lets you pick the look and starting with
-   Windows.
+2. Run `FluidBar.exe`. It needs no administrator rights. A short welcome lets you pick the look, bring over the
+   apps pinned to your taskbar and start FluidBar with Windows.
 3. FluidBar tells you when a new version is out. Click the notice, then **Update** (Settings › System).
 
 <p align="center"><img src="images/welcome.png" width="560" alt="The welcome window of the first start"></p>
