@@ -89,6 +89,9 @@ With several monitors, the dock and Alt+Tab can each keep to the windows of one 
 Choose a look, a size and the widgets, then drag them into the order you like. There are 53 widgets, and an empty
 dock is fine too. Icons can grow under the pointer if you turn that on.
 
+Drag folders and files onto the dock. A click on a folder shows what is inside, and files dropped on its icon go
+into it. Any app, folder or file can have an icon of your own: right-click it and choose **Change icon…**.
+
 Keep three docks and switch between them: Main, Work and Game each remember their own look, widgets and pinned apps.
 Game can switch on by itself when a full-screen game starts and leave when it closes.
 
@@ -141,7 +144,7 @@ The source code is not public.
 ## Po polsku
 
 **FluidBar** to dock dla Windows 11 (64-bit), który zastępuje pasek zadań. Ma podglądy okien, własne menu Start,
-głośność każdej aplikacji osobno, kalendarz, pogodę, notatki, zadania, giełdę, kalkulator z walutami, pobrane pliki, próbnik kolorów, kopiowanie tekstu z obrazów, przypomnienia o przerwach, baterie myszy i słuchawek, polecenia w wyszukiwaniu („głośność 30”, „minutnik 10”), czas przy ekranie, Pomodoro, powiadomienia i pięć wyglądów. Działa po
+głośność każdej aplikacji osobno, kalendarz, pogodę, notatki, zadania, giełdę, kalkulator z walutami, pobrane pliki, próbnik kolorów, kopiowanie tekstu z obrazów, przypomnienia o przerwach, baterie myszy i słuchawek, polecenia w wyszukiwaniu („głośność 30”, „minutnik 10”), czas przy ekranie, Pomodoro, powiadomienia, foldery i pliki na docku, własne ikony i pięć wyglądów. Działa po
 polsku i po angielsku, bez konta, reklam i telemetrii.
 
 1. Pobierz ZIP z [Releases](../../releases/latest) i rozpakuj cały folder, na przykład do `Dokumenty\FluidBar`.
