@@ -81,8 +81,8 @@ FluidBar comes with matching wallpapers.
 
 Also on board: copying text from any picture or video on the screen, an internet speed test, RGB lighting for
 Keychron keyboards and everything [OpenRGB](https://openrgb.org) reaches, the system tray, CPU, RAM and GPU readings, an
-Alt+Tab you can narrow down by typing, virtual desktops, app updates through winget, and a dock on every monitor,
-which can show only its own screen's windows.
+Alt+Tab you can narrow down by typing, virtual desktops, app updates through winget, and a dock on every monitor.
+With several monitors, the dock and Alt+Tab can each keep to the windows of one screen.
 
 ## Make it yours
 
