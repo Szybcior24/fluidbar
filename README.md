@@ -83,6 +83,9 @@ Five more have a light of their own. It follows the pointer, and each lights up 
     <td colspan="2"><img src="images/snow.png" alt="Snow falling on the dock"><br><b>Rain and snow</b><br>When it rains or snows in your city, it does on your dock too. Off until you turn it on, and never during games.</td>
   </tr>
   <tr>
+    <td colspan="2"><img src="images/accent.png" alt="The same dock under three wallpapers, each with its own accent color"><br><b>Your wallpaper's color</b><br>Sliders, charts and highlights can take the main color of your wallpaper. Change the wallpaper and the color flows into the new one. Off until you turn it on.</td>
+  </tr>
+  <tr>
     <td><img src="images/timer.png" alt="Timer"><br><b>Timer and stopwatch</b><br>Presets or your own time, with the countdown on the dock.</td>
     <td><img src="images/music.png" alt="Music"><br><b>Now playing</b><br>Cover, title and controls for whatever is playing, and a visualizer that moves with the sound.</td>
   </tr>
