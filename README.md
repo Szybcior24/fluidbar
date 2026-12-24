@@ -86,7 +86,7 @@ With several monitors, the dock and Alt+Tab can each keep to the windows of one 
 
 ## Make it yours
 
-Choose a look, a size and the widgets, then drag them into the order you like. There are 53 widgets, and an empty
+Choose a look, a size and the widgets, then drag them into the order you like. There are 55 widgets, and an empty
 dock is fine too. Icons can grow under the pointer if you turn that on.
 
 Drag folders and files onto the dock. A click on a folder shows what is inside, and files dropped on its icon go
@@ -125,8 +125,8 @@ Get-FileHash .\FluidBar.exe
 ## Privacy
 
 FluidBar sends nothing to its author. It goes online only for what you switch on: weather (Open-Meteo), stock prices
-(Yahoo Finance), exchange rates (frankfurter.dev), the ping in the network window (1.1.1.1), the speed test
-you start there (Cloudflare), and app updates (winget).
+(Yahoo Finance, only symbols and dates: how much you own and what you paid stays on your PC), exchange rates (frankfurter.dev), the ping in the network window (1.1.1.1), the speed test
+you start there (Cloudflare), app updates (winget), and the online calendars whose links you paste. Those links are stored encrypted on your PC.
 Once a day it also asks GitHub for a newer FluidBar; you can turn that off, and nothing installs without your click.
 The lighting widget talks to OpenRGB only on your own PC. Notes, tasks and screen time stay in a folder on your PC. Text copied from the screen is
 read by Windows on your PC.
