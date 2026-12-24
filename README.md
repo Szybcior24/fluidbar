@@ -72,6 +72,10 @@ Five more have a light of their own. It follows the pointer, and each lights up 
     <td><img src="images/photo.png" alt="A photo frame"><br><b>Photo</b><br>Your own pictures on the dock, a new one every day. They stay on your PC.</td>
   </tr>
   <tr>
+    <td><img src="images/water.png" alt="A glass that fills up as you drink"><br><b>Water</b><br>A glass on the dock that fills up as you drink, with your daily goal and the last week.</td>
+    <td><img src="images/breathing.png" alt="A flower that opens and closes with your breath"><br><b>Breathing</b><br>A flower that opens and closes at a calm pace. A minute, three or five, whenever you need a pause.</td>
+  </tr>
+  <tr>
     <td><img src="images/record.png" alt="A vinyl record with the cover of the playing track"><br><b>Vinyl record</b><br>The cover of the playing track on a record that turns with the music, and an arm that swings onto it.</td>
     <td><img src="images/sunset.png" alt="A light dock by day and a dark one after sunset"><br><b>A second look for the evening</b><br>The dock changes at sunset in your city and goes back at sunrise.</td>
   </tr>
@@ -113,7 +117,7 @@ With several monitors, the dock and Alt+Tab can each keep to the windows of one 
 
 ## Make it yours
 
-Choose a look, a size and the widgets, then drag them into the order you like. There are 62 widgets, and an empty
+Choose a look, a size and the widgets, then drag them into the order you like. There are 64 widgets, and an empty
 dock is fine too. Icons can grow under the pointer if you turn that on.
 
 Drag folders and files onto the dock. A click on a folder shows what is inside, and files dropped on its icon go
