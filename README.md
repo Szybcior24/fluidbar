@@ -44,6 +44,10 @@ FluidBar comes with matching wallpapers.
     <td><img src="images/calculator.png" alt="Calculator"><br><b>Calculator</b><br>Type a sum, a unit or an amount of money: <code>200+10%</code>, <code>5 km in mi</code>, <code>100 usd in eur</code>. It works in search too.</td>
   </tr>
   <tr>
+    <td><img src="images/portfolio.png" alt="My Stocks: the worth, profit and yearly chart of your own holdings"><br><b>My Stocks</b><br>Type in the stocks, ETFs and crypto you bought and see what they are worth, what you gained and how the year went. Your amounts stay on your PC.</td>
+    <td><img src="images/events.png" alt="Online calendar with the coming events"><br><b>Online calendar</b><br>What comes next in your Google, Outlook or iCloud calendar. Paste its private link, no signing in.</td>
+  </tr>
+  <tr>
     <td><img src="images/tasks.png" alt="To-do list"><br><b>To-do</b><br>A short list one click away, with the number still open on the dock.</td>
     <td><img src="images/screentime.png" alt="Screen time"><br><b>Screen time</b><br>Your day by the hour and by app. Counted and kept only on your PC.</td>
   </tr>
