@@ -13,12 +13,16 @@
   <a href="#po-polsku">Po polsku</a>
 </p>
 
-## Five looks
+## Ten looks
 
 Dark glass, light glass, black, white and clear. It can turn light and dark together with Windows. Every popup, menu and widget follows the look you choose, and
 FluidBar comes with matching wallpapers.
 
-![The dock in its five looks](images/themes.png)
+![The dock in five looks: dark glass, light glass, black, white and clear](images/themes.png)
+
+Five more have a light of their own. It follows the pointer, and each lights up its icons in its own way.
+
+![The dock in five more looks: Prism, Gloss, Neon, Outline and Blush](images/more-looks.png)
 
 ## What it does
 
@@ -56,6 +60,14 @@ FluidBar comes with matching wallpapers.
     <td><img src="images/progress.png" alt="Time progress"><br><b>Time progress</b><br>How much of the day, week, month or year is behind you.</td>
   </tr>
   <tr>
+    <td><img src="images/countdown.png" alt="Countdown with the days left to each date"><br><b>Countdown</b><br>The days left to a vacation, a birthday or a deadline. A yearly date starts over by itself.</td>
+    <td><img src="images/habits.png" alt="Habits with the last week of each"><br><b>Habits</b><br>Tick off what you want to do every day and see how many days in a row you have kept going.</td>
+  </tr>
+  <tr>
+    <td><img src="images/sounds.png" alt="Background sounds"><br><b>Background sounds</b><br>Rain, waves, wind, a campfire and noise, mixed as you like, with a timer. Made on your PC, nothing to download.</td>
+    <td><img src="images/cat.png" alt="A cat walking on the dock"><br><b>A cat</b><br>It walks on your dock, runs when the processor is busy and falls asleep when you are away.</td>
+  </tr>
+  <tr>
     <td><img src="images/timer.png" alt="Timer"><br><b>Timer and stopwatch</b><br>Presets or your own time, with the countdown on the dock.</td>
     <td><img src="images/music.png" alt="Music"><br><b>Now playing</b><br>Cover, title and controls for whatever is playing, and a visualizer that moves with the sound.</td>
   </tr>
@@ -90,7 +102,7 @@ With several monitors, the dock and Alt+Tab can each keep to the windows of one 
 
 ## Make it yours
 
-Choose a look, a size and the widgets, then drag them into the order you like. There are 55 widgets, and an empty
+Choose a look, a size and the widgets, then drag them into the order you like. There are 59 widgets, and an empty
 dock is fine too. Icons can grow under the pointer if you turn that on.
 
 Drag folders and files onto the dock. A click on a folder shows what is inside, and files dropped on its icon go
@@ -148,7 +160,7 @@ The source code is not public.
 ## Po polsku
 
 **FluidBar** to dock dla Windows 11 (64-bit), który zastępuje pasek zadań. Ma podglądy okien, własne menu Start,
-głośność każdej aplikacji osobno, kalendarz, pogodę, notatki, zadania, giełdę, kalkulator z walutami, pobrane pliki, próbnik kolorów, kopiowanie tekstu z obrazów, przypomnienia o przerwach, baterie myszy i słuchawek, polecenia w wyszukiwaniu („głośność 30”, „minutnik 10”), czas przy ekranie, Pomodoro, powiadomienia, foldery i pliki na docku, własne ikony i pięć wyglądów. Działa po
+głośność każdej aplikacji osobno, kalendarz, pogodę, notatki, zadania, giełdę, kalkulator z walutami, pobrane pliki, próbnik kolorów, kopiowanie tekstu z obrazów, przypomnienia o przerwach, baterie myszy i słuchawek, polecenia w wyszukiwaniu („głośność 30”, „minutnik 10”), czas przy ekranie, Pomodoro, powiadomienia, foldery i pliki na docku, odliczanie dni, nawyki, dźwięki tła, kota na docku, własne ikony i dziesięć wyglądów. Działa po
 polsku i po angielsku, bez konta, reklam i telemetrii.
 
 1. Pobierz ZIP z [Releases](../../releases/latest) i rozpakuj cały folder, na przykład do `Dokumenty\FluidBar`.
