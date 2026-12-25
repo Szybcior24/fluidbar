@@ -16,7 +16,9 @@
 ## Ten looks
 
 Dark glass, light glass, black, white and clear. It can turn light and dark together with Windows, or change to a second look at sunset. Every popup, menu and widget follows the look you choose, and
-FluidBar comes with 30 matching wallpapers.
+FluidBar comes with 40 matching wallpapers. You can have a new one every day. The ten newest are drawn with thin lines:
+
+<p align="center"><img src="images/wallpapers.png" alt="Ten line-drawn wallpapers, five dark and five light"></p>
 
 ![The dock in five looks: dark glass, light glass, black, white and clear](images/themes.png)
 
@@ -65,7 +67,7 @@ Five more have a light of their own. It follows the pointer, and each lights up 
   </tr>
   <tr>
     <td><img src="images/sounds.png" alt="Background sounds"><br><b>Background sounds</b><br>Rain, waves, wind, a campfire and noise, mixed as you like, with a timer. Made on your PC, nothing to download.</td>
-    <td><img src="images/cat.png" alt="A cat walking on the dock"><br><b>A cat</b><br>It walks on your dock, runs when the processor is busy and falls asleep when you are away.</td>
+    <td><img src="images/cat.png" alt="A cat, a dog, a duck and a capybara walking on the dock"><br><b>A cat, a dog, a duck and a capybara</b><br>They walk on your dock, run when the processor is busy and fall asleep when you are away.</td>
   </tr>
   <tr>
     <td><img src="images/sky.png" alt="The sun's way over the day and the moon tonight"><br><b>Sun and moon</b><br>Sunrise, sunset and the moon as it looks tonight, counted on your PC.</td>
@@ -120,7 +122,7 @@ With several monitors, the dock and Alt+Tab can each keep to the windows of one 
 
 ## Make it yours
 
-Choose a look, a size and the widgets, then drag them into the order you like. There are 64 widgets, and an empty
+Choose a look, a size and the widgets, then drag them into the order you like. There are 67 widgets, and an empty
 dock is fine too. Icons can grow under the pointer if you turn that on.
 
 Drag folders and files onto the dock. A click on a folder shows what is inside, and files dropped on its icon go
