@@ -16,7 +16,7 @@
 ## Ten looks
 
 Dark glass, light glass, black, white and clear. It can turn light and dark together with Windows, or change to a second look at sunset. Every popup, menu and widget follows the look you choose, and
-FluidBar comes with 40 matching wallpapers. You can have a new one every day. The ten newest are drawn with thin lines:
+FluidBar comes with 41 matching wallpapers. You can have a new one every day. Ten of them are drawn with thin lines:
 
 <p align="center"><img src="images/wallpapers.png" alt="Ten line-drawn wallpapers, five dark and five light"></p>
 
@@ -24,7 +24,7 @@ FluidBar comes with 40 matching wallpapers. You can have a new one every day. Th
 
 Five more have a light of their own. It follows the pointer, and each lights up its icons in its own way.
 
-![The dock in five more looks: Prism, Gloss, Neon, Outline and Blush](images/more-looks.png)
+![The dock in five more looks: Prism, Dark blush, Neon, Outline and Blush](images/more-looks.png)
 
 ## What it does
 
