@@ -37,7 +37,7 @@ Five more have a light of their own. It follows the pointer, and each lights up 
   </tr>
   <tr>
     <td><img src="images/mixer.png" alt="Sound mixer"><br><b>Volume for every app</b><br>Turn the wheel over an app's icon and only that app gets louder or quieter. Or open the mixer: mute one, switch between speakers and headphones.</td>
-    <td><img src="images/toggles.png" alt="Quick settings"><br><b>Quick settings</b><br>Wi-Fi, Bluetooth, night light, stay awake and the brightness of each monitor that supports it.</td>
+    <td><img src="images/toggles.png" alt="Quick settings"><br><b>Quick settings</b><br>Wi-Fi, Bluetooth, night light, stay awake, microphone, volume, the brightness of your monitors and handy shortcuts.</td>
   </tr>
   <tr>
     <td><img src="images/calendar.png" alt="Calendar"><br><b>Calendar</b><br>A month at a glance, with your own events and reminders.</td>
