@@ -10,6 +10,7 @@
 <meta property="og:image" content="https://szybcior24.github.io/fluidbar/images/hero.png">
 <meta name="theme-color" content="#0f1115">
 <link rel="icon" href="site/icon.png">
+<link rel="stylesheet" href="site/dock.css">
 <style>
 :root { --page: #0f1115; --panel: #181b21; --line: #ffffff1a; --text: #f2f3f5; --quiet: #a9afb9; --ink: #0f1115; --button: #f2f3f5; --glow: #8fb7ff; color-scheme: dark }
 :root[data-light] { --page: #f3f2f1; --panel: #fff; --line: #0000001c; --text: #1b1c1f; --quiet: #5b6068; --ink: #fff; --button: #1b1c1f; color-scheme: light }
@@ -37,9 +38,6 @@ header a:hover, .language:hover { color: var(--text) }
 .button:hover { opacity: .88 }
 .get small { font-size: 14px; color: var(--quiet) }
 
-.desk { position: relative; aspect-ratio: 1920 / 760; border-radius: 16px; overflow: hidden; background: var(--panel); box-shadow: 0 0 0 1px var(--line) }
-.desk img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: bottom; opacity: 0; transition: opacity .45s }
-.desk img.on { opacity: 1 }
 .looks { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; margin: 16px 0 0; padding: 0; list-style: none }
 .looks button { font: inherit; font-size: 15px; color: var(--quiet); background: none; border: 0; border-radius: 9px; padding: 8px 13px; cursor: pointer; transition: background-color .2s, color .2s }
 .looks button:hover { color: var(--text) }
@@ -47,7 +45,7 @@ header a:hover, .language:hover { color: var(--text) }
 
 section { padding: 112px 0 0 }
 section > h2 { font-size: clamp(28px, 3.6vw, 42px); font-weight: 640; max-width: 18em }
-section > h2 + p { color: var(--quiet); margin-top: 14px; max-width: 38em }
+section > h2 ~ p { color: var(--quiet); margin-top: 14px; max-width: 38em }
 .pictures { display: grid; grid-template-columns: repeat(2, 1fr); gap: 44px 32px; margin-top: 40px }
 .pictures img { width: 100%; height: auto; display: block; border-radius: 14px; margin-bottom: 16px }
 .pictures h3 { font-size: 21px; font-weight: 620 }
@@ -74,7 +72,6 @@ footer { border-top: 1px solid var(--line); margin-top: 72px; padding-top: 28px;
 @media (max-width: 760px) {
   .intro, .pictures, .codes, .know { grid-template-columns: 1fr }
   .intro { gap: 20px; padding-top: 20px }
-  .desk { aspect-ratio: 4 / 3; border-radius: 12px }
   section { padding-top: 80px }
   .typed { grid-template-columns: 1fr }
   .typed dt { border: 0; padding-bottom: 0 }
@@ -103,7 +100,40 @@ footer { border-top: 1px solid var(--line); margin-top: 72px; padding-top: 28px;
   </div>
 
   <div class="desk" id="desk"></div>
+  <p class="try" lang="en">Go ahead, click it. Icons open, sliders move, and you can drag things around.</p>
+  <p class="try" lang="pl">Śmiało, klikaj. Ikony się otwierają, suwaki działają, a elementy możesz przeciągać.</p>
   <ul class="looks" id="looks"></ul>
+  <div class="setup" id="setup">
+      <div>
+        <h3><span lang="en">Dock</span><span lang="pl">Dock</span></h3>
+        <div class="opt"><span><span lang="en">Size</span><span lang="pl">Rozmiar</span></span><div class="seg"><button type="button" data-set="size" value="standard"><span lang="en">Standard</span><span lang="pl">Standardowy</span></button><button type="button" data-set="size" value="minimal"><span lang="en">Minimal</span><span lang="pl">Minimalny</span></button></div></div>
+        <div class="opt"><span><span lang="en">Width</span><span lang="pl">Szerokość</span></span><div class="seg"><button type="button" data-set="width" value="fit"><span lang="en">Fit to icons</span><span lang="pl">Do ikon</span></button><button type="button" data-set="width" value="full"><span lang="en">Full</span><span lang="pl">Pełna</span></button></div></div>
+        <div class="opt"><span><span lang="en">Position</span><span lang="pl">Położenie</span></span><div class="seg"><button type="button" data-set="place" value="bottom"><span lang="en">Bottom</span><span lang="pl">Dół</span></button><button type="button" data-set="place" value="top"><span lang="en">Top</span><span lang="pl">Góra</span></button></div></div>
+        <div class="opt"><span><span lang="en">Tile outlines</span><span lang="pl">Obrysy kafelków</span></span><div class="seg"><button type="button" data-set="outlines" value="auto"><span lang="en">Theme</span><span lang="pl">Motyw</span></button><button type="button" data-set="outlines" value="on"><span lang="en">On</span><span lang="pl">Tak</span></button><button type="button" data-set="outlines" value="off"><span lang="en">Off</span><span lang="pl">Nie</span></button></div></div>
+      </div>
+      <div>
+        <h3><span lang="en">Elements</span><span lang="pl">Elementy</span></h3>
+        <label class="opt"><span><span lang="en">Enlarge icons under the pointer</span><span lang="pl">Powiększaj ikony pod kursorem</span></span><input type="checkbox" name="magnify"></label>
+        <label class="opt"><span><span lang="en">Start button</span><span lang="pl">Przycisk Start</span></span><input type="checkbox" name="start"></label>
+        <label class="opt"><span><span lang="en">Settings button</span><span lang="pl">Przycisk ustawień</span></span><input type="checkbox" name="gear"></label>
+        <label class="opt" id="zones-row"><span><span lang="en">Three zones</span><span lang="pl">Trzy strefy</span></span><input type="checkbox" name="zones"></label>
+      </div>
+      <div>
+        <h3><span lang="en">Wallpaper</span><span lang="pl">Tapeta</span></h3>
+        <div class="walls" id="walls"></div>
+      </div>
+      <div class="wide">
+        <h3><span lang="en">Widgets</span><span lang="pl">Widgety</span></h3>
+        <div class="chips" id="chips"></div>
+      </div>
+      <div class="keep">
+        <code id="my-code"></code>
+        <button type="button" class="strong" id="copy-mine"></button>
+        <button type="button" id="start-over"><span lang="en">Start over</span><span lang="pl">Od nowa</span></button>
+        <p lang="en">Like what you made? Paste this code into the search of the real FluidBar and it takes over the look, widgets and wallpaper.</p>
+        <p lang="pl">Podoba Ci się? Wklej ten kod w wyszukiwaniu prawdziwego FluidBara, a przejmie wygląd, widgety i tapetę.</p>
+      </div>
+  </div>
 
   <section>
     <h2><span lang="en">The things you open five windows for</span><span lang="pl">To, po co otwierasz pięć okien</span></h2>
@@ -128,10 +158,10 @@ footer { border-top: 1px solid var(--line); margin-top: 72px; padding-top: 28px;
   <section>
     <h2><span lang="en">Press the Windows key and type it</span><span lang="pl">Naciśnij klawisz Windows i napisz, czego chcesz</span></h2>
     <dl class="typed">
-      <dt><code lang="en">volume 30</code><code lang="pl">głośność 30</code></dt><dd><span lang="en">Sets the volume of your PC.</span><span lang="pl">Ustawia głośność komputera.</span></dd>
-      <dt><code lang="en">timer 10</code><code lang="pl">minutnik 10</code></dt><dd><span lang="en">Starts a countdown you can see on the dock.</span><span lang="pl">Włącza odliczanie, które widać na docku.</span></dd>
+      <dt><code lang="en">volume 30</code><code lang="pl">głośność 30</code></dt><dd><span lang="en">Sets the volume of your PC.</span><span lang="pl">Ustawia głośność komputera.</span><button type="button" data-type="volume 30|głośność 30"></button></dd>
+      <dt><code lang="en">timer 10</code><code lang="pl">minutnik 10</code></dt><dd><span lang="en">Starts a countdown you can see on the dock.</span><span lang="pl">Włącza odliczanie, które widać na docku.</span><button type="button" data-type="timer 10|minutnik 10"></button></dd>
       <dt><code lang="en">100 usd in eur</code><code lang="pl">100 usd na pln</code></dt><dd><span lang="en">Answers right there, with today's rate. Sums and units work too.</span><span lang="pl">Odpowiada od razu, po dzisiejszym kursie. Liczy też działania i jednostki.</span></dd>
-      <dt><code lang="en">theme neon</code><code lang="pl">motyw neon</code></dt><dd><span lang="en">Changes the whole dock.</span><span lang="pl">Zmienia cały dock.</span></dd>
+      <dt><code lang="en">theme neon</code><code lang="pl">motyw neon</code></dt><dd><span lang="en">Changes the whole dock.</span><span lang="pl">Zmienia cały dock.</span><button type="button" data-type="theme neon|motyw neon"></button></dd>
     </dl>
   </section>
 
@@ -165,39 +195,29 @@ footer { border-top: 1px solid var(--line); margin-top: 72px; padding-top: 28px;
 <script>
 const root = document.documentElement, $ = id => document.getElementById(id);
 const make = (tag, set = {}) => Object.assign(document.createElement(tag), set);
-// Each look: its picture (site/<id>.webp), its two names, whether the page turns light, and the color of its focus ring.
-const looks = [['glass-dark', 'Dark glass', 'Szkło ciemne', 0, '#8fb7ff'], ['black', 'Black', 'Czarny', 0, '#fff'], ['dark-blush', 'Dark blush', 'Ciemny róż', 0, '#ff9fb8'], ['neon', 'Neon', 'Neon', 0, '#b48cff'],
-  ['prism', 'Prism', 'Pryzmat', 0, '#cfd8ff'], ['outline', 'Outline', 'Kontur', 0, '#fff'], ['clear', 'Clear', 'Przezroczysty', 0, '#ffd27a'], ['glass-light', 'Light glass', 'Szkło jasne', 1, '#2c6e63'], ['white', 'White', 'Biały', 1, '#1b1c1f'], ['blush', 'Blush', 'Róż', 1, '#b0405f']];
-const show = id => {
-  for (const [name, , , light, ring] of looks) {
-    const on = name === id; let picture = $('desk-' + name);
-    if (on && !picture) $('desk').append(picture = make('img', { id: 'desk-' + name, src: `site/${name}.webp`, alt: `A desktop with the ${name.replace('-', ' ')} dock` }));
-    if (on) { picture.decode().catch(() => {}).then(() => picture.classList.toggle('on', $('look-' + name).getAttribute('aria-pressed') === 'true')); root.toggleAttribute('data-light', !!light); root.style.setProperty('--glow', ring); }
-    else picture?.classList.remove('on');
-    $('look-' + name).setAttribute('aria-pressed', on);
-  }
-};
-for (const [id, en, pl] of looks) {
-  const button = make('button', { type: 'button', id: 'look-' + id, onclick: () => show(id) }), item = make('li');
-  button.append(make('span', { lang: 'en', textContent: en }), make('span', { lang: 'pl', textContent: pl })); item.append(button); $('looks').append(item);
-}
-show('glass-dark');
-const codes = [['1', 'Neon evening', 'Neonowy wieczór', 'fluidbar-04W160G800A03G5RC1S001GC6803T0'],
-  ['2', 'Blush with a cat', 'Róż z kotem', 'fluidbar-054160G800A03GB8C1S0027868B006M'],
-  ['3', 'Light glass for work', 'Jasne szkło do pracy', 'fluidbar-048160G800A03G3RC1S002G8A8NGS00DJ']];
-for (const [id, en, pl, code] of codes) {
-  const card = make('article'), title = make('h3'), copy = make('button', { type: 'button' });
-  title.append(make('span', { lang: 'en', textContent: en }), make('span', { lang: 'pl', textContent: pl }));
-  const say = (a, b) => copy.replaceChildren(make('span', { lang: 'en', textContent: a }), make('span', { lang: 'pl', textContent: b }));
-  say('Copy the code', 'Kopiuj kod');
-  copy.onclick = async () => { try { await navigator.clipboard.writeText(code); say('Copied', 'Skopiowano'); } catch { getSelection().selectAllChildren(text); say('Press Ctrl+C', 'Naciśnij Ctrl+C'); } setTimeout(() => say('Copy the code', 'Kopiuj kod'), 2500); };
-  const text = make('code', { textContent: code });
-  card.append(make('img', { src: `site/code-${id}.webp`, loading: 'lazy', alt: en }), title, text, copy); $('code-list').append(card);
-}
+const say = (item, en, pl) => item.replaceChildren(make('span', { lang: 'en', textContent: en }), make('span', { lang: 'pl', textContent: pl }));
 const speak = language => { root.lang = language; try { localStorage.language = language; } catch {} };
 document.querySelector('.language').onclick = () => speak(root.lang === 'en' ? 'pl' : 'en');
 let saved; try { saved = localStorage.language; } catch {}
 root.lang = saved || (navigator.language.startsWith('pl') ? 'pl' : 'en');
+// A button that copies the text of `source`.
+const copies = (button, source) => {
+  const name = () => say(button, 'Copy the code', 'Kopiuj kod');
+  name();
+  button.onclick = async () => { try { await navigator.clipboard.writeText(source.textContent); say(button, 'Copied', 'Skopiowano'); } catch { getSelection().selectAllChildren(source); say(button, 'Press Ctrl+C', 'Naciśnij Ctrl+C'); } setTimeout(name, 2500); };
+};
+copies($('copy-mine'), $('my-code'));
+// Each code: its picture (site/code-<n>.webp), its two names, the code and what it puts on the desk above.
+const codes = [['Neon evening', 'Neonowy wieczór', 'fluidbar-04W160G800A03G5RC1S001GC6803T0', { look: 'neon', after: ['music', 'weather', 'clock'] }],
+  ['Blush with a cat', 'Róż z kotem', 'fluidbar-054160G800A03GB8C1S0027868B006M', { look: 'blush', after: ['pet', 'weather', 'notes', 'clock'] }],
+  ['Light glass for work', 'Jasne szkło do pracy', 'fluidbar-048160G800A03G3RC1S002G8A8NGS00DJ', { look: 'glass-light', after: ['volume', 'stocks', 'tasks', 'weather', 'clock'] }]];
+codes.forEach(([en, pl, code, look], i) => {
+  const card = make('article'), title = make('h3'), text = make('code', { textContent: code }), copy = make('button', { type: 'button' }), wear = make('button', { type: 'button', onclick: () => dockDemo.wear(look) }), both = make('div');
+  say(title, en, pl); say(wear, 'Try it above', 'Przymierz wyżej'); copies(copy, text); both.append(copy, wear);
+  card.append(make('img', { src: `site/code-${i + 1}.webp`, loading: 'lazy', alt: en }), title, text, both); $('code-list').append(card);
+});
+for (const button of document.querySelectorAll('[data-type]')) { say(button, 'Try it above', 'Wypróbuj wyżej'); button.onclick = () => dockDemo.type(button.dataset.type.split('|')[+(root.lang === 'pl')]); }
 </script>
+<script src="site/dock.js"></script>
 </body>
 </html>
