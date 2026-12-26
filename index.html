@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FluidBar: a dock for Windows 11</title>
+<meta name="description" content="FluidBar takes the place of the Windows 11 taskbar: window previews, volume for every app, 67 widgets and ten looks. Free public beta.">
+<meta property="og:title" content="FluidBar: a dock for Windows 11">
+<meta property="og:description" content="Takes the place of the taskbar. Ten looks, 67 widgets, free public beta.">
+<meta property="og:image" content="https://szybcior24.github.io/fluidbar/images/hero.png">
+<meta name="theme-color" content="#0f1115">
+<link rel="icon" href="site/icon.png">
+<style>
+:root { --page: #0f1115; --panel: #181b21; --line: #ffffff1a; --text: #f2f3f5; --quiet: #a9afb9; --ink: #0f1115; --button: #f2f3f5; --glow: #8fb7ff; color-scheme: dark }
+:root[data-light] { --page: #f3f2f1; --panel: #fff; --line: #0000001c; --text: #1b1c1f; --quiet: #5b6068; --ink: #fff; --button: #1b1c1f; color-scheme: light }
+* { box-sizing: border-box }
+html { scroll-behavior: smooth }
+body { margin: 0; background: var(--page); color: var(--text); font: 17px/1.55 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; transition: background-color .5s, color .5s }
+h1, h2, h3 { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; line-height: 1.12; letter-spacing: -.015em; text-wrap: balance; margin: 0 }
+p { margin: 0; text-wrap: pretty }
+a { color: inherit }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--glow); outline-offset: 3px }
+main, header, footer { max-width: 1160px; margin: 0 auto; padding: 0 24px }
+:root[lang=en] [lang=pl], :root[lang=pl] [lang=en] { display: none }
+
+header { display: flex; align-items: center; gap: 12px; height: 72px }
+header img { width: 28px; height: 28px; border-radius: 7px }
+header b { font-size: 18px; margin-right: auto }
+header a, .language { font-size: 15px; color: var(--quiet); text-decoration: none; background: none; border: 0; font-family: inherit; cursor: pointer; padding: 8px }
+header a:hover, .language:hover { color: var(--text) }
+
+.intro { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: end; padding: 28px 0 32px }
+.intro h1 { font-size: clamp(38px, 4.8vw, 58px); font-weight: 650 }
+.intro p { color: var(--quiet); font-size: 18px; max-width: 34em }
+.get { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 22px }
+.button { display: inline-block; background: var(--button); color: var(--ink); text-decoration: none; font-weight: 600; padding: 12px 22px; border-radius: 12px; transition: background-color .5s, color .5s }
+.button:hover { opacity: .88 }
+.get small { font-size: 14px; color: var(--quiet) }
+
+.desk { position: relative; aspect-ratio: 1920 / 760; border-radius: 16px; overflow: hidden; background: var(--panel); box-shadow: 0 0 0 1px var(--line) }
+.desk img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: bottom; opacity: 0; transition: opacity .45s }
+.desk img.on { opacity: 1 }
+.looks { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; margin: 16px 0 0; padding: 0; list-style: none }
+.looks button { font: inherit; font-size: 15px; color: var(--quiet); background: none; border: 0; border-radius: 9px; padding: 8px 13px; cursor: pointer; transition: background-color .2s, color .2s }
+.looks button:hover { color: var(--text) }
+.looks button[aria-pressed=true] { color: var(--text); background: var(--panel); box-shadow: 0 0 0 1px var(--line) }
+
+section { padding: 112px 0 0 }
+section > h2 { font-size: clamp(28px, 3.6vw, 42px); font-weight: 640; max-width: 18em }
+section > h2 + p { color: var(--quiet); margin-top: 14px; max-width: 38em }
+.pictures { display: grid; grid-template-columns: repeat(2, 1fr); gap: 44px 32px; margin-top: 40px }
+.pictures img { width: 100%; height: auto; display: block; border-radius: 14px; margin-bottom: 16px }
+.pictures h3 { font-size: 21px; font-weight: 620 }
+.pictures p { color: var(--quiet); margin-top: 6px; max-width: 32em }
+
+.typed { display: grid; grid-template-columns: auto 1fr; gap: 0; margin: 32px 0 0; border-top: 1px solid var(--line) }
+.typed > * { padding: 14px 0; border-bottom: 1px solid var(--line); margin: 0 }
+code { font: 16px/1.5 "Cascadia Code", Consolas, monospace }
+.typed dt { padding-right: 56px }
+.typed dd { color: var(--quiet) }
+
+.codes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 36px }
+.codes article { min-width: 0 }
+.codes img { width: 100%; display: block; border-radius: 12px; margin-bottom: 14px }
+.codes h3 { font-size: 18px; font-weight: 620 }
+.codes code { display: block; font-size: 13px; color: var(--quiet); overflow-wrap: anywhere; margin: 6px 0 12px }
+.codes button { font: inherit; font-size: 15px; font-weight: 600; color: var(--text); background: var(--panel); border: 0; box-shadow: 0 0 0 1px var(--line); border-radius: 10px; padding: 8px 16px; cursor: pointer }
+
+.know { margin: 32px 0 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px 48px }
+.know dt { font-weight: 620 }
+.know dd { margin: 4px 0 0; color: var(--quiet) }
+.last { padding-bottom: 40px }
+footer { border-top: 1px solid var(--line); margin-top: 72px; padding-top: 28px; padding-bottom: 48px; color: var(--quiet); font-size: 15px; display: flex; flex-wrap: wrap; gap: 8px 24px }
+@media (max-width: 760px) {
+  .intro, .pictures, .codes, .know { grid-template-columns: 1fr }
+  .intro { gap: 20px; padding-top: 20px }
+  .desk { aspect-ratio: 4 / 3; border-radius: 12px }
+  section { padding-top: 80px }
+  .typed { grid-template-columns: 1fr }
+  .typed dt { border: 0; padding-bottom: 0 }
+  .typed dd { padding-top: 2px }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important } }
+</style>
+</head>
+<body>
+<header>
+  <img src="site/icon.png" alt=""><b>FluidBar</b>
+  <a href="https://github.com/Szybcior24/fluidbar">GitHub</a>
+  <button class="language" type="button"><span lang="en">Polski</span><span lang="pl">English</span></button>
+</header>
+<main>
+  <div class="intro">
+    <h1><span lang="en">A taskbar you'd pick yourself</span><span lang="pl">Pasek zadań, który sam sobie wybierzesz</span></h1>
+    <div>
+      <p lang="en">FluidBar takes the place of the Windows 11 taskbar: your apps, window previews, widgets, a Start menu and the tray, in one bar with ten looks. Close it and the old taskbar is back.</p>
+      <p lang="pl">FluidBar zastępuje pasek zadań Windows 11: aplikacje, podglądy okien, widgety, menu Start i zasobnik w jednym pasku o dziesięciu wyglądach. Zamknij go, a stary pasek wraca.</p>
+      <div class="get">
+        <a class="button" href="https://github.com/Szybcior24/fluidbar/releases/latest"><span lang="en">Download the beta</span><span lang="pl">Pobierz betę</span></a>
+        <small lang="en">Free beta · Windows 11, 64-bit</small><small lang="pl">Darmowa beta · Windows 11, 64-bit</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="desk" id="desk"></div>
+  <ul class="looks" id="looks"></ul>
+
+  <section>
+    <h2><span lang="en">The things you open five windows for</span><span lang="pl">To, po co otwierasz pięć okien</span></h2>
+    <p lang="en">67 widgets, or none at all. A few to start with.</p>
+    <p lang="pl">67 widgetów albo ani jednego. Oto kilka na początek.</p>
+    <div class="pictures">
+      <div><img src="images/mixer.png" loading="lazy" width="1180" height="885" alt="Sound mixer with a slider for each app">
+        <h3><span lang="en">Volume for every app</span><span lang="pl">Głośność każdej aplikacji</span></h3>
+        <p lang="en">Turn the wheel over an app's icon and only that app gets quieter.</p><p lang="pl">Pokręć kółkiem nad ikoną aplikacji, a ściszysz tylko ją.</p></div>
+      <div><img src="images/batteries.png" loading="lazy" width="1180" height="885" alt="Batteries of a mouse, a keyboard and a headset">
+        <h3><span lang="en">Batteries of your gear</span><span lang="pl">Baterie Twojego sprzętu</span></h3>
+        <p lang="en">Wireless mice, keyboards, headsets and controllers, without their makers' apps.</p><p lang="pl">Myszy, klawiatury, słuchawki i pady bez programów producentów.</p></div>
+      <div><img src="images/previews.png" loading="lazy" width="1180" height="885" alt="Previews of three windows of one app">
+        <h3><span lang="en">Window previews</span><span lang="pl">Podglądy okien</span></h3>
+        <p lang="en">Hover an app to see its windows. Rest on one to peek at it full size.</p><p lang="pl">Najedź na aplikację, żeby zobaczyć jej okna. Zatrzymaj się na jednym, a pokaże się w całości.</p></div>
+      <div><img src="images/calendar.png" loading="lazy" width="1180" height="885" alt="Calendar with events">
+        <h3><span lang="en">Your month at a glance</span><span lang="pl">Cały miesiąc od razu</span></h3>
+        <p lang="en">Your own events, or the ones from Google, Outlook and iCloud.</p><p lang="pl">Twoje wydarzenia albo te z Google, Outlooka i iCloud.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span lang="en">Press the Windows key and type it</span><span lang="pl">Naciśnij klawisz Windows i napisz, czego chcesz</span></h2>
+    <dl class="typed">
+      <dt><code lang="en">volume 30</code><code lang="pl">głośność 30</code></dt><dd><span lang="en">Sets the volume of your PC.</span><span lang="pl">Ustawia głośność komputera.</span></dd>
+      <dt><code lang="en">timer 10</code><code lang="pl">minutnik 10</code></dt><dd><span lang="en">Starts a countdown you can see on the dock.</span><span lang="pl">Włącza odliczanie, które widać na docku.</span></dd>
+      <dt><code lang="en">100 usd in eur</code><code lang="pl">100 usd na pln</code></dt><dd><span lang="en">Answers right there, with today's rate. Sums and units work too.</span><span lang="pl">Odpowiada od razu, po dzisiejszym kursie. Liczy też działania i jednostki.</span></dd>
+      <dt><code lang="en">theme neon</code><code lang="pl">motyw neon</code></dt><dd><span lang="en">Changes the whole dock.</span><span lang="pl">Zmienia cały dock.</span></dd>
+    </dl>
+  </section>
+
+  <section id="codes">
+    <h2><span lang="en">Take someone's dock, or share yours</span><span lang="pl">Weź czyjś dock albo daj komuś swój</span></h2>
+    <p lang="en">A look code is a short text with the theme, layout, widgets and wallpaper. Paste one into the search. Your apps stay where they are, and <code>previous look</code> takes you back.</p>
+    <p lang="pl">Kod wyglądu to krótki tekst z motywem, układem, widgetami i tapetą. Wklej go w wyszukiwaniu. Twoje aplikacje zostają na miejscu, a <code>poprzedni wygląd</code> cofa zmianę.</p>
+    <div class="codes" id="code-list"></div>
+  </section>
+
+  <section class="last">
+    <h2><span lang="en">Before you download</span><span lang="pl">Zanim pobierzesz</span></h2>
+    <dl class="know">
+      <div><dt lang="en">It is a beta by one person</dt><dt lang="pl">To beta robiona przez jedną osobę</dt>
+        <dd lang="en">Things can break. Tell me on GitHub and I will look into it.</dd><dd lang="pl">Coś może nie działać. Napisz na GitHubie, a sprawdzę to.</dd></div>
+      <div><dt lang="en">Windows will show a warning</dt><dt lang="pl">Windows pokaże ostrzeżenie</dt>
+        <dd lang="en">The file has no paid publisher certificate yet. <a href="https://github.com/Szybcior24/fluidbar#windows-protected-your-pc">How to check your copy</a></dd><dd lang="pl">Plik nie ma jeszcze płatnego certyfikatu wydawcy. <a href="https://github.com/Szybcior24/fluidbar#po-polsku">Co wtedy zrobić</a></dd></div>
+      <div><dt lang="en">Nothing is installed</dt><dt lang="pl">Niczego nie instalujesz</dt>
+        <dd lang="en">Unpack the ZIP and run one file, without administrator rights. No account, no ads, no telemetry.</dd><dd lang="pl">Rozpakuj ZIP i uruchom jeden plik, bez uprawnień administratora. Bez konta, reklam i telemetrii.</dd></div>
+      <div><dt lang="en">It updates when you say so</dt><dt lang="pl">Aktualizuje się, gdy Ty zechcesz</dt>
+        <dd lang="en">FluidBar tells you about a new version. It installs only when you click Update.</dd><dd lang="pl">FluidBar powie Ci o nowej wersji. Zainstaluje ją dopiero po kliknięciu Aktualizuj.</dd></div>
+    </dl>
+    <div class="get" style="margin-top:44px"><a class="button" href="https://github.com/Szybcior24/fluidbar/releases/latest"><span lang="en">Download the beta</span><span lang="pl">Pobierz betę</span></a></div>
+  </section>
+</main>
+<footer>
+  <a href="https://github.com/Szybcior24/fluidbar/issues/new"><span lang="en">Report a problem</span><span lang="pl">Zgłoś problem</span></a>
+  <a href="https://www.tiktok.com/@fluidbar.app">TikTok</a>
+  <span lang="en">The source code is not public.</span><span lang="pl">Kod źródłowy nie jest publiczny.</span>
+</footer>
+<script>
+const root = document.documentElement, $ = id => document.getElementById(id);
+const make = (tag, set = {}) => Object.assign(document.createElement(tag), set);
+// Each look: its picture (site/<id>.webp), its two names, whether the page turns light, and the color of its focus ring.
+const looks = [['glass-dark', 'Dark glass', 'Szkło ciemne', 0, '#8fb7ff'], ['black', 'Black', 'Czarny', 0, '#fff'], ['dark-blush', 'Dark blush', 'Ciemny róż', 0, '#ff9fb8'], ['neon', 'Neon', 'Neon', 0, '#b48cff'],
+  ['prism', 'Prism', 'Pryzmat', 0, '#cfd8ff'], ['outline', 'Outline', 'Kontur', 0, '#fff'], ['clear', 'Clear', 'Przezroczysty', 0, '#ffd27a'], ['glass-light', 'Light glass', 'Szkło jasne', 1, '#2c6e63'], ['white', 'White', 'Biały', 1, '#1b1c1f'], ['blush', 'Blush', 'Róż', 1, '#b0405f']];
+const show = id => {
+  for (const [name, , , light, ring] of looks) {
+    const on = name === id; let picture = $('desk-' + name);
+    if (on && !picture) $('desk').append(picture = make('img', { id: 'desk-' + name, src: `site/${name}.webp`, alt: `A desktop with the ${name.replace('-', ' ')} dock` }));
+    if (on) { picture.decode().catch(() => {}).then(() => picture.classList.toggle('on', $('look-' + name).getAttribute('aria-pressed') === 'true')); root.toggleAttribute('data-light', !!light); root.style.setProperty('--glow', ring); }
+    else picture?.classList.remove('on');
+    $('look-' + name).setAttribute('aria-pressed', on);
+  }
+};
+for (const [id, en, pl] of looks) {
+  const button = make('button', { type: 'button', id: 'look-' + id, onclick: () => show(id) }), item = make('li');
+  button.append(make('span', { lang: 'en', textContent: en }), make('span', { lang: 'pl', textContent: pl })); item.append(button); $('looks').append(item);
+}
+show('glass-dark');
+const codes = [['1', 'Neon evening', 'Neonowy wieczór', 'fluidbar-04W160G800A03G5RC1S001GC6803T0'],
+  ['2', 'Blush with a cat', 'Róż z kotem', 'fluidbar-054160G800A03GB8C1S0027868B006M'],
+  ['3', 'Light glass for work', 'Jasne szkło do pracy', 'fluidbar-048160G800A03G3RC1S002G8A8NGS00DJ']];
+for (const [id, en, pl, code] of codes) {
+  const card = make('article'), title = make('h3'), copy = make('button', { type: 'button' });
+  title.append(make('span', { lang: 'en', textContent: en }), make('span', { lang: 'pl', textContent: pl }));
+  const say = (a, b) => copy.replaceChildren(make('span', { lang: 'en', textContent: a }), make('span', { lang: 'pl', textContent: b }));
+  say('Copy the code', 'Kopiuj kod');
+  copy.onclick = async () => { try { await navigator.clipboard.writeText(code); say('Copied', 'Skopiowano'); } catch { getSelection().selectAllChildren(text); say('Press Ctrl+C', 'Naciśnij Ctrl+C'); } setTimeout(() => say('Copy the code', 'Kopiuj kod'), 2500); };
+  const text = make('code', { textContent: code });
+  card.append(make('img', { src: `site/code-${id}.webp`, loading: 'lazy', alt: en }), title, text, copy); $('code-list').append(card);
+}
+const speak = language => { root.lang = language; try { localStorage.language = language; } catch {} };
+document.querySelector('.language').onclick = () => speak(root.lang === 'en' ? 'pl' : 'en');
+let saved; try { saved = localStorage.language; } catch {}
+root.lang = saved || (navigator.language.startsWith('pl') ? 'pl' : 'en');
+</script>
+</body>
+</html>

@@ -15,6 +15,8 @@
 
 ## Ten looks
 
+<p align="center"><img src="images/looks.webp" alt="One dock changing through its ten looks"></p>
+
 Dark glass, light glass, black, white and clear. It can turn light and dark together with Windows, or change to a second look at sunset. Every popup, menu and widget follows the look you choose, and
 FluidBar comes with 41 matching wallpapers. You can have a new one every day. Ten of them are drawn with thin lines:
 
@@ -110,7 +112,8 @@ Five more have a light of their own. It follows the pointer, and each lights up 
       <code>volume 30</code> · <code>mute</code> · <code>pause</code><br>
       <code>timer 10</code> · <code>pomodoro</code><br>
       <code>todo buy milk</code><br>
-      <code>theme black</code> · <code>dock work</code> · <code>color</code> · <code>text</code> · <code>lock</code><br><br>
+      <code>theme black</code> · <code>dock work</code> · <code>look code</code> · <code>dock picture</code><br>
+      <code>color</code> · <code>text</code> · <code>lock</code><br><br>
       Sums, units and currencies get an answer right there.</td>
   </tr>
 </table>
@@ -127,6 +130,21 @@ dock is fine too. Icons can grow under the pointer if you turn that on.
 
 Drag folders and files onto the dock. A click on a folder shows what is inside, and files dropped on its icon go
 into it. Any app, folder or file can have an icon of your own: right-click it and choose **Change icon…**.
+
+Like someone's dock? Ask for their **look code**, a short text with the theme, the layout, the widgets and the
+wallpaper. Paste it into the search and your dock looks the same, with your own apps still on it. Type `previous look`
+to go back. A code holds nothing personal.
+
+Three docks to try:
+
+<table>
+  <tr><td width="50%"><img src="site/code-1.webp" alt="Neon dock with music and weather"></td>
+  <td><b>Neon evening:</b> music, weather, clock<br><code>fluidbar-04W160G800A03G5RC1S001GC6803T0</code></td></tr>
+  <tr><td><img src="site/code-2.webp" alt="Pink dock with a cat, weather and notes"></td>
+  <td><b>Blush with a cat:</b> cat, weather, notes, clock<br><code>fluidbar-054160G800A03GB8C1S0027868B006M</code></td></tr>
+  <tr><td><img src="site/code-3.webp" alt="Light glass dock with stocks and tasks"></td>
+  <td><b>Light glass for work:</b> volume, stocks, tasks, weather, clock<br><code>fluidbar-048160G800A03G3RC1S002G8A8NGS00DJ</code></td></tr>
+</table>
 
 Keep three docks and switch between them: Main, Work and Game each remember their own look, widgets and pinned apps.
 Game can switch on by itself when a full-screen game starts and leave when it closes.
