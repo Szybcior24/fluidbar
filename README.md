@@ -125,7 +125,7 @@ With several monitors, the dock and Alt+Tab can each keep to the windows of one 
 
 ## Make it yours
 
-Choose a look, a size and the widgets, then drag them into the order you like. There are 67 widgets, and an empty
+Choose a look, a size and the widgets, then drag them into the order you like. There are 70 widgets, and an empty
 dock is fine too. Icons can grow under the pointer if you turn that on.
 
 Drag folders and files onto the dock. A click on a folder shows what is inside, and files dropped on its icon go
