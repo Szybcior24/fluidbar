@@ -8,7 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>Download the latest beta</b></a> ·
+  <a href="https://apps.microsoft.com/detail/9P9KW5H2BW1V"><b>Get it from Microsoft Store</b></a> ·
+  <a href="../../releases/latest">Download the ZIP</a> ·
   <a href="../../issues/new">Report a problem</a> ·
   <a href="#po-polsku">Po polsku</a>
 </p>
@@ -155,6 +156,11 @@ Game can switch on by itself when a full-screen game starts and leave when it cl
 
 ## Install
 
+**From Microsoft Store (recommended):** open [FluidBar in the Store](https://apps.microsoft.com/detail/9P9KW5H2BW1V) and click **Get**. Microsoft signs
+this version, so Windows shows no warning, and the Store updates it.
+
+**From a ZIP:**
+
 1. Download the ZIP from [Releases](../../releases/latest) and unpack the whole folder, for example into
    `Documents\FluidBar`.
 2. Run `FluidBar.exe`. It needs no administrator rights. A short welcome lets you pick the look, bring over the
@@ -163,12 +169,15 @@ Game can switch on by itself when a full-screen game starts and leave when it cl
 
 <p align="center"><img src="images/welcome.png" width="560" alt="The welcome window of the first start"></p>
 
+**Moving from the ZIP to the Store:** install FluidBar from the Store, start it and agree when it asks to take over from
+the running copy. Your dock and settings stay as they are. Then delete the old folder.
+
 Closing FluidBar brings the Windows taskbar back. `README.txt` in the ZIP lists what it changes in Windows and how
 to remove it.
 
 ### "Windows protected your PC"
 
-Windows shows this for new programs that have no paid publisher certificate yet, and FluidBar does not have one. If
+Only the ZIP version can show this. Windows does it for new programs that have no paid publisher certificate. If
 you downloaded it from this page, click **More info**, then **Run anyway**. To check your copy first, compare it
 with the SHA-256 GitHub shows next to each file in the release:
 
@@ -181,7 +190,8 @@ Get-FileHash .\FluidBar.exe
 FluidBar sends nothing to its author. It goes online only for what you switch on: weather (Open-Meteo), stock prices
 (Yahoo Finance, only symbols and dates: how much you own and what you paid stays on your PC), exchange rates (frankfurter.dev), the ping in the network window (1.1.1.1), the speed test
 you start there (Cloudflare), app updates (winget), and the online calendars whose links you paste. Those links are stored encrypted on your PC.
-Once a day it also asks GitHub for a newer FluidBar; you can turn that off, and nothing installs without your click.
+The ZIP version also asks GitHub once a day for a newer FluidBar; you can turn that off, and it installs nothing without
+your click. The Store updates its own version.
 The lighting widget talks to OpenRGB only on your own PC. Notes, tasks and screen time stay in a folder on your PC. Text copied from the screen is
 read by Windows on your PC.
 
@@ -201,11 +211,17 @@ The source code is not public.
 głośność każdej aplikacji osobno, kalendarz, pogodę, notatki, zadania, giełdę, kalkulator z walutami, pobrane pliki, próbnik kolorów, kopiowanie tekstu z obrazów, przypomnienia o przerwach, baterie myszy i słuchawek, polecenia w wyszukiwaniu („głośność 30”, „minutnik 10”), czas przy ekranie, Pomodoro, powiadomienia, foldery i pliki na docku, odliczanie dni, nawyki, dźwięki tła, kota na docku, wschód słońca i fazę księżyca, własne zdjęcia, własne ikony i dziesięć wyglądów. Działa po
 polsku i po angielsku, bez konta, reklam i telemetrii.
 
+**Z Microsoft Store (polecane):** otwórz [FluidBar w Sklepie](https://apps.microsoft.com/detail/9P9KW5H2BW1V) i kliknij **Pobierz**. Tę wersję podpisuje
+Microsoft, więc Windows nie pokazuje ostrzeżenia, a aktualizuje ją Sklep. Jeśli masz już wersję z ZIP-a, uruchom tę ze
+Sklepu i zgódź się na przejęcie. Dock i ustawienia zostaną, a stary folder możesz usunąć.
+
+**Z ZIP-a:**
+
 1. Pobierz ZIP z [Releases](../../releases/latest) i rozpakuj cały folder, na przykład do `Dokumenty\FluidBar`.
 2. Uruchom `FluidBar.exe`. Uprawnienia administratora nie są potrzebne.
 3. FluidBar powiadomi Cię o nowej wersji. Kliknij powiadomienie, a potem **Aktualizuj** (Ustawienia › System).
 
-Jeśli Windows pokaże „System Windows ochronił ten komputer”, to dlatego, że program nie ma jeszcze płatnego
+Jeśli przy wersji z ZIP-a Windows pokaże „System Windows ochronił ten komputer”, to dlatego, że nie ma ona płatnego
 certyfikatu wydawcy. Przy pliku pobranym z tej strony kliknij **Więcej informacji**, a potem **Uruchom mimo to**.
 
 Beta jest bezpłatna. Uwagi zgłaszaj w [Issues](../../issues/new), po polsku też. Instrukcja jest w ZIP-ie
