@@ -14,9 +14,9 @@
   <a href="#po-polsku">Po polsku</a>
 </p>
 
-## Ten looks
+## Eleven looks
 
-<p align="center"><img src="images/looks.webp" alt="One dock changing through its ten looks"></p>
+<p align="center"><img src="images/looks.webp" alt="One dock changing through its looks"></p>
 
 Dark glass, light glass, black, white and clear. It can turn light and dark together with Windows, or change to a second look at sunset. Every popup, menu and widget follows the look you choose, and
 FluidBar comes with 41 matching wallpapers. You can have a new one every day. Ten of them are drawn with thin lines:
@@ -28,6 +28,10 @@ FluidBar comes with 41 matching wallpapers. You can have a new one every day. Te
 Five more have a light of their own. It follows the pointer, and each lights up its icons in its own way.
 
 ![The dock in five more looks: Prism, Dark blush, Neon, Outline and Blush](images/more-looks.png)
+
+The newest is Obsidian: a thick slab of black glass with a ground edge and raised tiles that light up under the pointer.
+
+![Obsidian: a dock of black glass with raised tiles, on the Malachite wallpaper](images/obsidian.png)
 
 ## What it does
 
@@ -208,7 +212,7 @@ The source code is not public.
 ## Po polsku
 
 **FluidBar** to dock dla Windows 11 (64-bit), który zastępuje pasek zadań. Ma podglądy okien, własne menu Start,
-głośność każdej aplikacji osobno, kalendarz, pogodę, notatki, zadania, giełdę, kalkulator z walutami, pobrane pliki, próbnik kolorów, kopiowanie tekstu z obrazów, przypomnienia o przerwach, baterie myszy i słuchawek, polecenia w wyszukiwaniu („głośność 30”, „minutnik 10”), czas przy ekranie, Pomodoro, powiadomienia, foldery i pliki na docku, odliczanie dni, nawyki, dźwięki tła, kota na docku, wschód słońca i fazę księżyca, własne zdjęcia, własne ikony i dziesięć wyglądów. Działa po
+głośność każdej aplikacji osobno, kalendarz, pogodę, notatki, zadania, giełdę, kalkulator z walutami, pobrane pliki, próbnik kolorów, kopiowanie tekstu z obrazów, przypomnienia o przerwach, baterie myszy i słuchawek, polecenia w wyszukiwaniu („głośność 30”, „minutnik 10”), czas przy ekranie, Pomodoro, powiadomienia, foldery i pliki na docku, odliczanie dni, nawyki, dźwięki tła, kota na docku, wschód słońca i fazę księżyca, własne zdjęcia, własne ikony i jedenaście wyglądów. Działa po
 polsku i po angielsku, bez konta, reklam i telemetrii.
 
 **Z Microsoft Store (polecane):** otwórz [FluidBar w Sklepie](https://apps.microsoft.com/detail/9P9KW5H2BW1V) i kliknij **Pobierz**. Tę wersję podpisuje
