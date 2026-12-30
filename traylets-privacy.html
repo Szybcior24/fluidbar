@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traylets: privacy policy</title>
+<meta name="description" content="What Traylets keeps on your PC and which services it asks, in English and Polish.">
+<meta name="theme-color" content="#0f1115">
+<style>
+:root { --page: #0f1115; --line: #ffffff1a; --text: #f2f3f5; --quiet: #a9afb9; --glow: #8fb7ff; color-scheme: dark }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--page); color: var(--text); font: 17px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif }
+h1, h2 { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; line-height: 1.15; letter-spacing: -.015em; margin: 0 }
+h1 { font-size: clamp(34px, 5vw, 46px); font-weight: 650 }
+h2 { font-size: 23px; font-weight: 620; margin-top: 44px }
+p { margin: 12px 0 0; color: var(--quiet); text-wrap: pretty }
+h1 + p { font-size: 18px; color: var(--text) }
+code { overflow-wrap: anywhere }
+a { color: inherit }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--glow); outline-offset: 3px }
+header, main { max-width: 780px; margin: 0 auto; padding: 0 24px }
+header { display: flex; align-items: center; justify-content: space-between; height: 72px }
+header strong { font-weight: 700 }
+.language { font: inherit; font-size: 15px; color: var(--quiet); background: none; border: 0; cursor: pointer; padding: 8px }
+.language:hover { color: var(--text) }
+main { padding-top: 28px; padding-bottom: 72px }
+dl { margin: 20px 0 0; border-top: 1px solid var(--line) }
+dt { font-weight: 620; padding-top: 14px }
+dd { margin: 2px 0 0; padding-bottom: 14px; color: var(--quiet); border-bottom: 1px solid var(--line) }
+:root[lang=en] [lang=pl], :root[lang=pl] [lang=en] { display: none }
+</style>
+</head>
+<body>
+<header>
+  <strong>Traylets</strong>
+  <button class="language" type="button"><span lang="en">Polski</span><span lang="pl">English</span></button>
+</header>
+<main>
+<article lang="en">
+<h1>Privacy policy</h1>
+<p>Traylets collects nothing about you and sends nothing to its author. There is no account, no ads and no telemetry.</p>
+<p>Last changed: 30 December 2026.</p>
+
+<h2>What stays on your PC</h2>
+<p>Traylets keeps two files in the folder <code>.traylets</code> in your Windows profile: your settings, with the city you chose for the weather, and the last forecast.</p>
+<p>To fill its widgets, it reads from Windows which apps use sound and how loud they are, the title, artist and cover of what is playing, the battery level of your wireless devices, and how busy your processor, memory, graphics card and network are. It also reads where the buttons on the taskbar are, to find a free place. All of this stays in the program's memory only. It is not saved and does not leave your PC. Traylets does not record sound.</p>
+
+<h2>When Traylets goes online</h2>
+<dl>
+<dt>Weather: MET Norway (api.met.no)</dt><dd>Only while the weather widget is on and a city is chosen, usually once every three hours. Traylets sends the coordinates of that city, rounded to about a kilometre, with the program's name, version and project address. The search for a city works on your PC, so what you type is not sent. Traylets does not ask Windows for your location. As with any website, the service sees your IP address, and its own privacy policy applies.</dd>
+<dt>Traylets Plus: Microsoft Store</dt><dd>Traylets asks the Store whether you own Plus and what it costs. The purchase takes place in the Store's own window, and Traylets never sees your payment details.</dd>
+</dl>
+
+<h2>What Microsoft tells the author</h2>
+<p>Microsoft shows every author in the Store summaries of installs, sales and crashes, and the reviews you write. They do not say who you are, apart from the name you choose to show with a review. Microsoft collects them under its own privacy policy, and what your PC sends it depends on your Windows settings.</p>
+
+<h2>Removing your data</h2>
+<p>Quit Traylets and delete the folder <code>%USERPROFILE%\.traylets</code>. Uninstalling the app leaves this folder behind. The author keeps no data of yours.</p>
+
+<h2>Contact and changes</h2>
+<p>Ask through <a href="https://github.com/Szybcior24/fluidbar/issues/new">GitHub Issues</a>; what you write there is public. If Traylets starts to use another service, this page will say so.</p>
+</article>
+
+<article lang="pl">
+<h1>Polityka prywatności</h1>
+<p>Traylets nie zbiera danych o Tobie i niczego nie wysyła autorowi. Nie ma konta, reklam ani telemetrii.</p>
+<p>Ostatnia zmiana: 30 grudnia 2026.</p>
+
+<h2>Co zostaje na Twoim komputerze</h2>
+<p>Traylets zapisuje dwa pliki w folderze <code>.traylets</code> w Twoim profilu Windows: ustawienia, razem z miastem wybranym do pogody, oraz ostatnią prognozę.</p>
+<p>Aby wypełnić widgety, odczytuje z Windows, które aplikacje używają dźwięku i jak głośno, tytuł, wykonawcę i okładkę tego, co gra, poziom baterii urządzeń bezprzewodowych oraz obciążenie procesora, pamięci, karty graficznej i sieci. Sprawdza też, gdzie na pasku zadań są przyciski, aby znaleźć wolne miejsce. To wszystko jest tylko w pamięci programu. Nie jest zapisywane i nie opuszcza komputera. Traylets nie nagrywa dźwięku.</p>
+
+<h2>Kiedy Traylets łączy się z internetem</h2>
+<dl>
+<dt>Pogoda: MET Norway (api.met.no)</dt><dd>Tylko gdy widget pogody jest włączony i ma wybrane miasto, zwykle raz na trzy godziny. Traylets wysyła współrzędne tego miasta, zaokrąglone do około kilometra, oraz nazwę programu, wersję i adres projektu. Miasta wyszukuje na Twoim komputerze, więc wpisywany tekst nie jest wysyłany. Traylets nie pyta Windows o Twoje położenie. Jak przy każdej stronie, usługa widzi Twój adres IP i obowiązuje jej własna polityka prywatności.</dd>
+<dt>Traylets Plus: Microsoft Store</dt><dd>Traylets pyta Sklep, czy masz dodatek Plus i ile kosztuje. Kupujesz w oknie Sklepu, a Traylets nie widzi danych płatności.</dd>
+</dl>
+
+<h2>Co Microsoft przekazuje autorowi</h2>
+<p>Microsoft pokazuje każdemu autorowi w Sklepie zestawienia instalacji, sprzedaży i awarii oraz napisane przez Ciebie opinie. Nie wynika z nich, kim jesteś, poza nazwą, którą pokażesz przy opinii. Microsoft zbiera te dane według własnej polityki prywatności, a to, co wysyła mu Twój komputer, zależy od ustawień Windows.</p>
+
+<h2>Usuwanie danych</h2>
+<p>Zamknij Traylets i usuń folder <code>%USERPROFILE%\.traylets</code>. Odinstalowanie aplikacji zostawia ten folder. Autor nie przechowuje żadnych Twoich danych.</p>
+
+<h2>Kontakt i zmiany</h2>
+<p>Pytania zadasz przez <a href="https://github.com/Szybcior24/fluidbar/issues/new">GitHub Issues</a>; wpisy są tam publiczne. Jeśli Traylets zacznie korzystać z innej usługi, ta strona to pokaże.</p>
+</article>
+</main>
+<script>
+const root = document.documentElement;
+document.querySelector('.language').onclick = () => { root.lang = root.lang === 'en' ? 'pl' : 'en'; try { localStorage.language = root.lang; } catch {} };
+let saved; try { saved = localStorage.language; } catch {}
+root.lang = saved || (navigator.language.startsWith('pl') ? 'pl' : 'en');
+</script>
+</body>
+</html>
