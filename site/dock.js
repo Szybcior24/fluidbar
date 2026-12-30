@@ -36,10 +36,10 @@ const icon = name => `<img class="icon" src="${pictures[name]}" alt="" draggable
 
 // ---- what the dock can show -----------------------------------------------------------------------------------
 // The page's order of the looks; the last number is the theme's place in the app (LookCode.h).
-const looks = [['glass-dark', 'Dark glass', 'Szkło ciemne', 0, '#8fb7ff', 'zorza', 3], ['black', 'Black', 'Czarny', 0, '#fff', 'orbita', 0], ['dark-blush', 'Dark blush', 'Ciemny róż', 0, '#ff9fb8', 'dalia', 6], ['neon', 'Neon', 'Neon', 0, '#b48cff', 'puls', 7],
+const looks = [['glass-dark', 'Dark glass', 'Szkło ciemne', 0, '#8fb7ff', 'zorza', 3], ['black', 'Black', 'Czarny', 0, '#fff', 'orbita', 0], ['slab', 'Obsidian', 'Obsydian', 0, '#e9e9ee', 'malachit', 10], ['dark-blush', 'Dark blush', 'Ciemny róż', 0, '#ff9fb8', 'dalia', 6], ['neon', 'Neon', 'Neon', 0, '#b48cff', 'puls', 7],
   ['prism', 'Prism', 'Pryzmat', 0, '#cfd8ff', 'dyspersja', 5], ['outline', 'Outline', 'Kontur', 0, '#fff', 'uskok', 8], ['clear', 'Clear', 'Przezroczysty', 0, '#ffd27a', 'polcien', 4], ['glass-light', 'Light glass', 'Szkło jasne', 1, '#2c6e63', 'laguna', 2], ['white', 'White', 'Biały', 1, '#1b1c1f', 'magnolia', 1], ['blush', 'Blush', 'Róż', 1, '#b0405f', 'magnolia', 9]]
   .map(([id, en, pl, light, ring, wall, theme]) => ({ id, en, pl, light, ring, wall, theme }));
-const walls = { zorza: 10, orbita: 2, dalia: 41, puls: 11, dyspersja: 19, uskok: 1, polcien: 13, laguna: 7, magnolia: 22 }; // their places in the app
+const walls = { zorza: 10, orbita: 2, dalia: 41, puls: 11, dyspersja: 19, uskok: 1, polcien: 13, laguna: 7, magnolia: 22, malachit: 17 }; // their places in the app
 const apps = { files: ['Files', 'Pliki'], web: ['Browser', 'Przeglądarka'], photos: ['Photos', 'Zdjęcia'], calculator: ['Calculator', 'Kalkulator'], notepad: ['Notepad', 'Notatnik'] };
 const widgets = { music: [3, 'Music', 'Muzyka'], resources: [1, 'PC usage', 'Zużycie komputera'], volume: [2, 'Volume', 'Głośność'], toggles: [24, 'Quick settings', 'Szybkie ustawienia'], weather: [25, 'Weather', 'Pogoda'], stocks: [41, 'Stocks', 'Notowania'],
   tasks: [43, 'Tasks', 'Zadania'], notes: [22, 'Notes', 'Notatki'], timer: [10, 'Timer', 'Minutnik'], pet: [58, 'Cat', 'Kot'], notifications: [21, 'Notifications', 'Powiadomienia'], clock: [0, 'Clock', 'Zegar'] };
@@ -408,7 +408,7 @@ const codeOf = s => {
 
 const button = (data, value, inside) => { const b = node(`<button type="button">${inside}</button>`); b.dataset[data] = value; return b; };
 document.getElementById('looks').append(...looks.map(l => { const li = document.createElement('li'); li.append(button('lookIs', l.id, both(l.en, l.pl))); return li; }));
-document.getElementById('walls').append(...Object.keys(walls).map((id, i) => { const b = button('wallIs', id, ''); b.style.backgroundPositionY = i * 12.5 + '%'; b.ariaLabel = `Wallpaper / Tapeta ${i + 1}`; return b; }));
+document.getElementById('walls').append(...Object.keys(walls).map((id, i) => { const b = button('wallIs', id, ''); b.style.backgroundPositionY = i * 100 / 9 + '%'; b.ariaLabel = `Wallpaper / Tapeta ${i + 1}`; return b; }));
 document.getElementById('chips').append(...Object.entries(widgets).map(([id, [, en, pl]]) => button('widgetIs', id, both(en, pl))));
 document.addEventListener('click', e => {
   const b = e.target.closest?.('button'); if (!b) return;

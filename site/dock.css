@@ -10,6 +10,7 @@
 .desk[data-look=dark-blush] { --body: #21121ae0; --shade: linear-gradient(100deg, #9c4a6638, #2c162038 50%, #a3614c38); --panel-1: #33202a; --raised: #4d3140; --ink-1: #fdf0f3; --ink-2: #d2b4bf; --mark: #f0a3b8; --rim: linear-gradient(90deg, #ffc7d5, #f2b79c, #ffd9e2, #f0a3b8, #ffd9e2, #f2b79c, #ffc7d5); --rim-flat: #f2b7b4; --tile: #ffd9e20d; --edge: #ffd9e238 }
 .desk[data-look=neon] { --body: #0c0a18e0; --shade: linear-gradient(100deg, #3f2a8c33, #120e2433 50%, #7a1f6333); --panel-1: #1b1730; --raised: #2e2750; --ink-1: #f5f2ff; --ink-2: #bcb4d9; --mark: #c3b1ff; --rim: linear-gradient(90deg, #35d6ff, #7a7bff, #ff5fc4, #9a6bff, #35d6ff, #b46bff, #ff5fa8); --rim-flat: #9a6bff; --tile: #c3b1ff0f; --edge: #c3b1ff38 }
 .desk[data-look=outline] { --body: #000; --shade: none; --panel-1: #101011; --raised: #262628; --ink-1: #fff; --ink-2: #aeaeb3; --mark: #fff; --rim: #ffffffe0; --rim-flat: #ffffffe0; --tile: transparent; --edge: #ffffff33 }
+.desk[data-look=slab] { --body: #0c0c0e; --shade: linear-gradient(#ffffff0a, #0000 40%); --panel-1: #17171a; --raised: #27272b; --ink-1: #f6f6f8; --ink-2: #adadb4; --mark: #f6f6f8; --rim: linear-gradient(90deg, #77787e, #c9cad0, #9a9ba1, #c9cad0, #77787e); --rim-flat: #9a9ba1; --tile: #161618; --edge: #ffffff24; --hover: #232327 }
 .desk[data-look=blush] { --body: #fbe4eae6; --shade: linear-gradient(100deg, #ffffff4d, #f7b9c94d 50%, #ffe6d24d); --panel-1: #fff5f8; --raised: #f3d0dc; --ink-1: #40202d; --ink-2: #7c5060; --mark: #a8325c; --on-mark: #fafdff; --track: #40202d2b; --rim: linear-gradient(90deg, #fff, #ffe2cf, #fff, #ffd3df, #fff, #ffe2cf, #fff); --rim-flat: #ffffffe6; --tile: #ffffff40; --edge: #ffffffb3; --hover: #ffffff8c }
 .desk[data-outlines=on] { --edge: color-mix(in srgb, var(--ink-1) 26%, transparent) }
 .desk[data-outlines=off] { --edge: transparent }
@@ -37,6 +38,8 @@
 .desk[data-width=full][data-zones] .gap { display: block }
 .tile { position: relative; flex: none; display: flex !important; align-items: center; justify-content: center; gap: 7px; height: calc(var(--bar) - 10px); min-width: 36px; padding: 0 8px !important; border-radius: 9px; background: var(--tile); box-shadow: inset 0 0 0 1px var(--edge); transition: background-color .15s; touch-action: pan-y; white-space: nowrap; font-weight: 600; font-size: 12px; line-height: 1.32 }
 .tile:hover, .tile.open { background: var(--hover) }
+.desk[data-look=slab] .tile { background: linear-gradient(#ffffff0f, #0000 55%), var(--tile); box-shadow: inset 0 0 0 1px #000, inset 0 2px 0 -.5px #ffffff4d, inset 0 0 0 2px var(--edge), 0 1px 3px #000 }
+.desk[data-look=slab] .tile:is(:hover, .open) { background: linear-gradient(#ffffff24, #ffffff08 60%), var(--hover); box-shadow: inset 0 0 0 1px #000, inset 0 2px 0 -.5px #ffffffa6, inset 0 0 0 2px #ffffff57, 0 1px 3px #000 }
 .tile.held { z-index: 5; cursor: grabbing; background: var(--hover) }
 .tile.app { padding: 0 6px !important; min-width: 36px }
 .tile.app .icon { transition: transform .18s cubic-bezier(.2, .8, .3, 1.2) }
@@ -191,8 +194,8 @@ div.opt { flex-wrap: wrap }
 .opt input:checked::after { translate: 18px 0; background: var(--ink) }
 .opt input:focus-visible { outline: 2px solid var(--glow); outline-offset: 2px }
 label.opt { cursor: pointer }
-.walls { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px }
-.walls button { border: 0; padding: 0; border-radius: 8px; aspect-ratio: 16 / 9; background: url(walls.webp) 0 0 / 100% 900%; outline-offset: 2px }
+.walls { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px }
+.walls button { border: 0; padding: 0; border-radius: 8px; aspect-ratio: 16 / 9; background: url(walls.webp) 0 0 / 100% 1000%; outline-offset: 2px }
 .walls button[aria-pressed=true] { box-shadow: 0 0 0 2px var(--panel), 0 0 0 4px var(--text) }
 .chips { display: flex; flex-wrap: wrap; gap: 7px }
 .chips button { border: 0; background: var(--page); color: var(--quiet); border-radius: 9px; padding: 6px 12px; font-size: 14px }
@@ -205,11 +208,11 @@ label.opt { cursor: pointer }
 .keep .strong:first-of-type { margin-left: auto }
 .typed button { font-size: 14px; font-weight: 500; padding: 3px 12px; margin-left: 10px }
 .codes article > div { display: flex; flex-wrap: wrap; gap: 8px }
-@media (max-width: 900px) { .setup { grid-template-columns: 1fr 1fr } .setup > :nth-child(3) { grid-column: 1 / -1 } .walls { grid-template-columns: repeat(9, 1fr) } }
+@media (max-width: 900px) { .setup { grid-template-columns: 1fr 1fr } .setup > :nth-child(3) { grid-column: 1 / -1 } .walls { grid-template-columns: repeat(10, 1fr) } }
 @media (max-width: 760px) {
   .desk { height: 540px; border-radius: 12px }
   .setup { grid-template-columns: 1fr; padding: 22px 18px }
-  .walls { grid-template-columns: repeat(3, 1fr) }
+  .walls { grid-template-columns: repeat(5, 1fr) }
   .keep .strong:first-of-type { margin-left: 0 }
   .win { width: 300px }
 }
